@@ -1,0 +1,5 @@
+<div id="<%= dom_id message %>" >
+  <strong><%= message.user.email %></strong> 
+  <span>(<%= message.created_at.strftime("%H:%M") %>):</span>
+  <div><%= message.content %></div>
+</div>

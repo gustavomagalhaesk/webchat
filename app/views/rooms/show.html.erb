@@ -1,0 +1,21 @@
+<p style="color: green"><%= notice %></p>
+
+<h2>Sala: <%= @room.name %></h2>
+
+<%= render @room %>
+<%= turbo_stream_from @room %>
+
+<div id="messages">
+  <%= render @room.messages %>
+</div>
+
+<%= render partial: "messages/form", locals: { room: @room, message: Message.new } %>
+
+<hr>
+
+<div>
+  <%= link_to "Edit this room", edit_room_path(@room) %> |
+  <%= link_to "Back to rooms", rooms_path %>
+
+  <%= button_to "Destroy this room", @room, method: :delete %>
+</div>
