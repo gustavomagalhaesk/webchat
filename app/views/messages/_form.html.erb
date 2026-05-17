@@ -1,6 +1,6 @@
-<%= form_with(model: [room, message], local: false) do |form| %>
+<%= form_with(model: [room, message], id: "new_message", local: false) do |form| %>
   <div>
-    <%= form.text_field :content, placeholder: "Digite sua mensagem...", autocomplete: "off" %>
+    <%= form.text_field :content, placeholder: "Write a message", autocomplete: "off" %>
     <%= form.submit "Enviar" %>
   </div>
 <% end %>
